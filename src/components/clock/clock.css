@@ -1,0 +1,18 @@
+body{
+  font-family: 'Times New Roman', Times, serif;
+  --webkit-font-smoothing:antialiased;
+  --moz-osx-font-smoothing:grayscale;
+}
+code{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+/* clock */
+.color{
+  text-align: center;
+  color: cornflowerblue;
+}
+.container h2{
+  color: coral;
+}

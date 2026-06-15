@@ -1,0 +1,33 @@
+body{
+  font-family: 'Times New Roman', Times, serif;
+  --webkit-font-smoothing:antialiased;
+  --moz-osx-font-smoothing:grayscale;
+}
+code{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.container{
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+}
+span{
+  font-size: 60px;
+  cursor: pointer;
+}
+.colored{
+color:rgb(255,128,0);
+}
+.unColor{
+  color: black;
+
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,13 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+// import "./components/rating/star.css";
+// import "./components/clock/clock.css";
+// import "./components/otpinput/otp.css";
+import "./components/datetimeGreeting/datetimegreeting.css";
+
+ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+);

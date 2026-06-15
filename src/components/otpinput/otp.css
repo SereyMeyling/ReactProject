@@ -1,0 +1,39 @@
+body{
+  font-family: 'Times New Roman', Times, serif;
+  --webkit-font-smoothing:antialiased;
+  --moz-osx-font-smoothing:grayscale;
+}
+code{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.container{
+    text-align: center;
+}
+.container input{
+    width: 50px;
+    height: 50px;
+    outline: none;
+    border: 2px solid black;
+    border-radius: 2px;
+    margin: 11px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.container button{
+    width: 140px;
+    height: 40px;
+    background-color: dodgerblue;
+    color: white;
+    font-size: 21px;
+    border: none;
+    cursor: pointer;
+    margin-top: 33px;
+}
+.container input:focus{
+    border: 2px solid dodgerblue;
+}
+.msg{
+    color: red;
+}

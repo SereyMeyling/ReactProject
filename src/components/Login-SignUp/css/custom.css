@@ -1,0 +1,139 @@
+@font-face {
+    font-family: koulen;
+    src: url(../font/Koulen/Koulen-Regular.ttf);
+  }
+@font-face {
+    font-family: battambang;
+    src: url(../font/Battambang/Battambang-Regular.ttf);
+  }
+@font-face {
+    font-family: openSan;
+    src: url(../font/Open_Sans/static/OpenSans-Regular.ttf);
+  }
+@font-face {
+    font-family: openSanBold;
+    src: url(../font/Open_Sans/static/OpenSans-Bold.ttf);
+  }
+  h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
+    font-family:  battambang, openSanBold !important;
+    color: #241385 !important;
+  }
+.menu-header{
+    background-color: #EF266C !important;
+}
+.nav-link, .dropdown-item{
+    font-family:  battambang, openSanBold;
+    color:#241385 !important;
+
+}
+ul.dropdown-menu.show{
+    background: #c6104f;
+}
+.container .cardbox .card{
+  display: flex !important;
+}
+.card2{
+  column-gap: 20px !important;
+  padding-right: 20px !important;
+}
+footer{
+  margin: 0;
+  /* display: flex; */
+  align-items: center; 
+  /* width: 1000px;*/
+  height: 100vh;
+  justify-content: center !important; 
+  
+}
+.footer{
+  background-color: #EF266C;
+  padding-left: 400px;
+}
+.footer a.logo3{
+  text-align: center;
+  justify-content: center !important;
+  padding-left: 150px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.card2{
+  padding-top: 10px;
+  margin-top: 100px;
+  margin-left: 80px;
+  margin-bottom: 60px;
+}
+li{
+  display: inline;
+  text-align: center;
+  justify-content: center;
+}
+.end a{
+  color: white;
+  text-align: center;
+  justify-content: center;
+}
+.imgfooter img{
+  justify-content: center !important;
+}
+.card-title2{
+  text-align: center;
+  color: white !important;
+}
+.card-text2{
+  color: yellow !important;
+  text-align: center;
+}
+.container3{
+  width: 700px;
+  height: 250px;
+  background-color: #EF266C;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 200px;
+  border-radius: 30px;
+}
+.container3 img{
+  justify-content: left;
+  width: 120px;
+  height: 200px;
+  float: left;
+  padding-right: 10px;
+}
+.container3 ,.container4, p{
+  justify-content: right !important;
+  color: white !important;
+
+}
+.container3 button{
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+.container3 h1{
+  text-align: center;
+  color: white !important;
+}
+.container3 , .container4 , h4{
+  padding-bottom: 10px;
+  color: white !important;
+}
+.owner{
+  width: 100px;
+  height: 200px;
+  float: left;
+
+
+}
+.btn{
+  align-items: center !important;
+}
+.container4{
+  width: 500px;
+  height: 230px;
+  background-color: #EF266C;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 300px;
+  border-radius: 30px;
+  
+}

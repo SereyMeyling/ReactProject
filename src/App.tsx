@@ -1,12 +1,9 @@
 import { useState } from "react";
 import "./App.css";
-import Datetimegreeting from "./components/datetimeGreeting/datetimegreeting";
+import Searchfilter from "./components/searchFilter/searchfilter";
+
 function App() {
-  return (
-    <div>
-      <Datetimegreeting></Datetimegreeting>
-    </div>
-  );
+  return <Searchfilter></Searchfilter>;
 }
 
 export default App;

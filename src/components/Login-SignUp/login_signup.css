@@ -1,0 +1,104 @@
+body{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+code{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: left;
+    background-color: darkblue;
+    padding: 11px;
+}
+nav ul li a{
+    color: white;
+    margin-inline: 11px;
+    text-decoration: none;
+    list-style: none;
+}
+nav ul li {
+    text-decoration: none;
+    list-style: none;
+}
+.head{
+    font-size: 20px;
+}
+form{
+    width: 330px;
+    text-align: center;
+}
+form input{
+    width: 95%;
+    padding: 5px;
+    border: 1px solid rgb(119,119,119);
+    font-size: 17px;
+    color: rgb(83,83,83);
+}
+form button{
+    width: 135px;
+    height: 33px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    margin-top: 22px;
+}
+form .heading{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.account{
+    text-align: left;
+    margin-top: -10px;
+}
+.account p{
+    font-size: 14px;
+    color: rgb(83,83,83);
+    margin-top: 5px;
+}
+.account a{
+    color: rgb(0,0,255);
+    cursor: pointer;
+}
+.main-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 53px;
+}
+.image{
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+}
+.logo{
+    width: 30px;
+    height: 30px;
+}
+.login-form{
+    margin:auto;
+}
+.signup{
+    display: flex;
+}
+.welcome{
+    text-decoration: none;
+    font-weight: 600px;
+    font-size: 20px;
+}
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+.errMsg{
+    text-align: center;
+    font-size: 25px;
+    background-color: red;
+    width: 300px;
+    margin: auto;
+    color: white;
+}

@@ -1,0 +1,19 @@
+
+.itemlist{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 18px;
+    border: 2px solid rgb(0,0,0);
+}
+.itemlist p{
+    margin-top: 40px;
+}
+.itemlist img{
+    width: 90px;
+}
+.type{
+    display: flex;
+    justify-content: space-around;
+    margin-left: -22px;
+    margin-top: 10px;
+}

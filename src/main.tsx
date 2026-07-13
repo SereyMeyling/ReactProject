@@ -7,7 +7,9 @@ import App from "./App";
 // import "./components/datetimeGreeting/datetimegreeting.css";
 // import "./components/Login-SignUp/login_signup.css";
 import "./components/Login-SignUp/css/bootstrap.min.css";
-import "./components/searchFilter/searchfilter.css";
+// import "./components/searchFilter/searchfilter.css";
+// import "./components/DarkMode/darkmode.css";
+import "./components/dictionary/dictionary.css";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>

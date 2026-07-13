@@ -1,9 +1,9 @@
-import { useState } from "react";
+import React, { Suspense, useState } from "react";
 import "./App.css";
-import Searchfilter from "./components/searchFilter/searchfilter";
+import Dictionary from "./components/dictionary/dictionary";
 
 function App() {
-  return <Searchfilter></Searchfilter>;
+  return <Dictionary></Dictionary>;
 }
 
 export default App;

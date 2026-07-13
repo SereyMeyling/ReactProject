@@ -1,0 +1,38 @@
+
+nav {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+nav ul li {
+  list-style: none;
+  display: inline;
+  padding-left: 10px;
+  gap: 50px;
+}
+.light-mode {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+}
+.icon {
+  cursor: pointer;
+}
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+.main {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 80px;
+  padding: 23px;
+}
+.mainText {
+}
+.main button {
+  background-color: dodgerblue;
+  color: white;
+}
+.main img {
+  width: 300px;
+}

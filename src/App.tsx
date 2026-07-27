@@ -1,9 +1,11 @@
-import React, { Suspense, useState } from "react";
 import "./App.css";
-import Dictionary from "./components/dictionary/dictionary";
-
+import Pagination from "./components/Pagination/pagination";
 function App() {
-  return <Dictionary></Dictionary>;
+  return (
+    <div>
+      <Pagination></Pagination>
+    </div>
+  );
 }
 
 export default App;

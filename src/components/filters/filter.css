@@ -1,0 +1,71 @@
+body{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+code{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: black;
+    color: white;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav ul li{
+    margin-inline: 22px;
+    font-size: 22px;
+}
+
+.card{
+    margin-top: 32px;
+    display: flex;
+    background-color: black;
+    padding: 22px;
+    border-radius: 11px;
+}
+.card .text{
+    margin-left: 11px;
+    font-size: 20px;
+    color: white;
+}
+.category{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 22px;
+}
+.category label{
+    font-size: 24px;
+}
+.category select{
+    width: 220px;
+    border: 2px solid black;
+    margin-left: 11px;
+    padding: 6px;
+    font-size: 19px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+.product{
+    width: 600px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: auto;
+    position: relative;
+    margin-top: 88px;
+}
+.product img{
+    width: 400px;
+    height: 300px;
+}
+.searchBar input{
+    padding: 5px;
+    font-size: 18px;
+    border: 2px solid black;
+    outline: none;
+}

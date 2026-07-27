@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    width: 580px;
+    margin: auto;
+    padding: 11px;
+    background-color: rgb(235, 190, 197);
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.inputTask {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container input {
+    width: 100%;
+    padding: 9px;
+    border: none;
+    font-size: 22px;
+    border-radius: 2px;
+}
+
+.container button {
+    border: none;
+    background-color: rgb(71, 137, 137);
+    color: white;
+    font-size: 20px;
+    margin-left: 6px;
+    border-radius: 3px;
+    cursor: pointer;
+    width: 60%;
+    height: 54px;
+}
+.taskData{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 14px;
+}
+.taskData p{
+    font-size: 23px;
+    margin-left: 8px;
+}
+.taskData #deleteIcon{
+    position: relative;
+    left: -9%;
+    top: 15px;
+    cursor: pointer;
+    font-size: 21px;
+    color: black;
+}
